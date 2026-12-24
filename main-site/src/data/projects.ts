@@ -22,6 +22,7 @@ const pixelSnakeTui = 'https://raw.githubusercontent.com/OrAxelerator/pixel-snak
 const thumbSwap = 'https://raw.githubusercontent.com/OrAxelerator/thumbSwap/refs/heads/main/icon512.png';
 const noteTube = 'https://raw.githubusercontent.com/OrAxelerator/NoteTube/refs/heads/main/icon512.png';
 const tda = 'https://raw.githubusercontent.com/OrAxelerator/tda/refs/heads/main/frontend/public/cards/13_theme1.png';
+const sudokuArenaImg = 'https://github.com/OrAxelerator/sudoku/blob/main/exemple.jpg?raw=true'
 // TODO: descriptions et images dédiées pour les 5 premiers projets.
 export const projects: Project[] = [
   {
@@ -41,6 +42,15 @@ export const projects: Project[] = [
     color: 'rgb(49, 120, 198)',
     link: 'https://github.com/OrAxelerator/tda',
     stack: ['ts', 'react'],
+  },
+  {
+    slug: 'sudoku-arena',
+    name: 'Sudoku Arena 2000',
+    description: "Battaille d'algo python de résolution de sudoku",
+    img: sudokuArenaImg,
+    color: 'rgb(67, 122, 247)',
+    link: 'https://oraxelerator.github.io/web/websites/pixel-info/index.html',
+    stack: ['ts', 'css3', "react", "python"],
   },
   {
     slug: 'pixel-snake-tui',
@@ -114,4 +124,5 @@ export const projects: Project[] = [
     link: 'https://oraxelerator.github.io/web/websites/pixel-info/index.html',
     stack: ['js', 'html5', 'css3'],
   },
+
 ];
